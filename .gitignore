@@ -1,0 +1,21 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Playwright
+/ms-playwright/
+playwright-report/
+test-results/
+artifacts/
+
+# Credentials
+creds.json
+
+# OS files
+.DS_Store
+Thumbs.db
